@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # heron: triage suspicious e-mails
+=======
+# heron, a phishing triage tool
+>>>>>>> ae659a22f51acb37b6110f2d322aea4e6397e43e
 
 Heron is a Python application that analyses email messages and assigns a phishing risk score.
 
