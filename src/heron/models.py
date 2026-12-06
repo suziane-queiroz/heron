@@ -1,4 +1,3 @@
-
 """The data types of the triage domain."""
 
 from dataclasses import dataclass

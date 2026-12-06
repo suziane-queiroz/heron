@@ -1,4 +1,3 @@
-
 """Combine the indicator points into a score and a verdict."""
 
 from heron.features import ALL_CHECKS
@@ -10,7 +9,7 @@ SUSPICIOUS_THRESHOLD = 3
 
 def triage(email: ParsedEmail) -> TriageResult:
     """Run all phishing checks and determine the email verdict.
-    
+
     Parameters
     ----------
     email : ParsedEmail
@@ -32,4 +31,3 @@ def verdict_for(score: int) -> Verdict:
     if score >= SUSPICIOUS_THRESHOLD:
         return Verdict.SUSPICIOUS
     return Verdict.BENIGN
-

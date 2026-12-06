@@ -8,6 +8,7 @@ from heron.models import ParsedEmail
 
 _URL_RE = re.compile("https?://[^\\s\"'<>]+")
 
+
 def _domain(header_value: str) -> str | None:
     """Return the domain of the address in a From/Reply-To value, or None."""
     _, address = parseaddr(header_value)
