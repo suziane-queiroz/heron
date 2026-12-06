@@ -3,6 +3,7 @@
 
 import re
 from collections.abc import Callable
+
 from heron.models import ParsedEmail
 
 W_KEYWORD = 1
