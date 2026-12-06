@@ -9,7 +9,18 @@ SUSPICIOUS_THRESHOLD = 3
 
 
 def triage(email: ParsedEmail) -> TriageResult:
-    """Run every check on one message and decide its verdict."""
+    """Run all phishing checks and determine the email verdict.
+    
+    Parameters
+    ----------
+    email : ParsedEmail
+        The parsed email to be analysed.
+
+    Returns
+    -------
+    TriageResult
+        The phishing score and verdict of the email.
+    """
     score = sum(check(email) for check in ALL_CHECKS)
     return TriageResult(email.email_id, score, verdict_for(score))
 

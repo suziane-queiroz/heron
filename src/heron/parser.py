@@ -17,7 +17,20 @@ def _domain(header_value: str) -> str | None:
 
 
 def parse_eml(raw: str, email_id: str) -> ParsedEmail:
-    """Read one raw message once and keep only what the checks need."""
+    """Parse an email and extract the information needed for phishing checks.
+
+    Parameters
+    ----------
+    raw : str
+        The original email, including its headers and body.
+    email_id : str
+        The identifier of the email, such as its file name.
+
+    Returns
+    -------
+    ParsedEmail
+        The extracted email information used by the phishing checks.
+    """
     msg = message_from_string(raw, policy=policy.default)
     sender = str(msg.get("From", ""))
     return ParsedEmail(

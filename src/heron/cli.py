@@ -31,7 +31,7 @@ def check_mail(path: Path) -> list[TriageResult]:
 
 
 def report(results: list[TriageResult]) -> None:
-    """A line for each email, with its verdict and its score."""
+    """Print one line for each email, with its verdict and its score."""
     for r in results:
         print(f"{r.email_id:<28} {r.verdict:<10} score={r.score}")
 
