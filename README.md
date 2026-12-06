@@ -1,4 +1,4 @@
-# Heron – Phishing Email Triage
+# heron: triage suspicious e-mails
 
 Heron is a Python application that analyses email messages and assigns a phishing risk score.
 
